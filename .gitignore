@@ -1,0 +1,16 @@
+# Character assets, personal timelines/scripts, generated media, and audio
+example/audio/
+example/ref/
+example/takes/
+example/work/
+example/sheet*.png
+example/face*.png
+example/*.png
+example/*.mp4
+example/*.mov
+example/*.wav
+example/*.mp3
+example/*.json
+!example/*.template.json
+__pycache__/
+*.pyc

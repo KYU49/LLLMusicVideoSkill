@@ -1,0 +1,59 @@
+{
+  "bpm": 120.0,
+  "audio": "audio/song.wav",
+  "audio_start": 0.0,
+  "cut_colors": ["red", "cream", "cyan"],
+  "jobs": 4,
+  "deblush": true,
+  "fx": {"bloom": 0.22, "bloom_r": 16.0, "ca": 1.8, "vignette": 0.22, "grain": 3.5},
+  "palette": {
+    "cream": [244, 240, 232],
+    "ink": [14, 14, 20],
+    "red": [228, 28, 58],
+    "cyan": [0, 224, 224],
+    "orange": [255, 118, 42],
+    "slate": [38, 42, 54]
+  },
+  "scenes": [
+    {
+      "clip": "takes/bridge_quiet_101.mp4",
+      "len": 3.40,
+      "speed": 1.50,
+      "from": 0,
+      "anchor": "bottom",
+      "bg": {"type": "embers_dark", "color": "ink", "cols": ["cyan", "cream", "slate"]},
+      "grade": "cinema_cool",
+      "shadow": null,
+      "outline": null,
+      "rim_glow": "cyan",
+      "rim_strength": 0.30,
+      "scale": [1.03, 1.12],
+      "cam": {"scale": [1.02, 1.10], "rot": [-3, 0], "ease": "smooth"},
+      "words": [
+        {"t": "ここに歌詞1", "x": 960, "y": 895, "h": 145, "color": "cream", "shadow": "ink", "rot": 0, "at": 0.02, "until": 3.30, "anim": "fade"}
+      ]
+    },
+    {
+      "clip": "takes/chorus_sprint_101.mp4",
+      "len": 2.75,
+      "speed": 1.85,
+      "from": 0,
+      "anchor": "bottom",
+      "cut": "glitch",
+      "bg": {"type": "z_grid", "color": "ink", "cols": ["red", "cream", "slate"], "dir": 1, "speed": 1.7},
+      "fg_z": {"dir": 1, "speed": 1.9, "color": "red", "color2": "cream"},
+      "shadow": null,
+      "outline": null,
+      "rim_glow": "red",
+      "rim_strength": 0.42,
+      "pump": 0.05,
+      "shake": 6.0,
+      "scale": [1.03, 1.18],
+      "cam": {"scale": [1.20, 1.03], "rot": [-6, 2], "ease": "snap"},
+      "words": [
+        {"t": "CHORUS", "x": 960, "y": 480, "h": 400, "color": "red", "shadow": null, "rot": 0, "at": 0.0, "until": 2.65, "front": false, "alpha": 0.20, "allow_overflow": true, "anim": "slam"},
+        {"t": "ここに歌詞2", "x": 1450, "y": 890, "h": 155, "color": "cream", "shadow": "ink", "rot": 0, "at": 0.02, "until": 2.65, "anim": "slam"}
+      ]
+    }
+  ]
+}

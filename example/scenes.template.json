@@ -1,0 +1,28 @@
+{
+  "noun": "young protagonist",
+  "pronouns": ["they", "them", "their"],
+  "screen": "green",
+  "who": "an anime protagonist in their twenties with dark tousled medium hair, sharp amber eyes, a simple dark jacket over a plain tee, slim dark pants and boots, with no hat and no glasses",
+  "keep": "the same face, hair, eyes, dark jacket, plain tee, slim dark pants, boots and body proportions, with no hat and no cheek blush",
+  "trail": "Hair and open jacket tails",
+  "fist": "From the first frame to the last both hands stay balled into tight fists: the hands never open, no finger is ever stretched out or spread, no open palm is ever seen.",
+  "sheet": "sheet.png",
+  "face": "face.png",
+  "voice": "audio/vocal.wav",
+  "scenes": {
+    "chorus_sprint": {
+      "speed": 1.85,
+      "fist": true,
+      "sing": true,
+      "start": 38.0,
+      "move": "0.0-1.1s: small and far away; sprints straight toward the lens while the camera dashes head-on, jacket tails streaming behind. 1.1-2.5s: size fills the frame as shoulders twist with each stride. 2.5-3.8s: plants one boot and slides to a sharp stop, hair and jacket overshooting forward. 3.8-5.1s: camera glides into a tight tilted close-up of intense eyes, singing hard."
+    },
+    "bridge_quiet": {
+      "speed": 1.50,
+      "fist": true,
+      "sing": true,
+      "start": 20.0,
+      "move": "0.0-1.2s: extreme close-up from slightly below of lowered head, bangs shadowing the eyes, quiet exhale. 1.2-2.8s: camera pulls diagonally upward to a knee-up three-quarter shot with generous bright green space above hair crown. 2.8-4.1s: lifts chin slowly, eyes catching light from beneath bangs. 4.1-5.1s: settles into a crisp slightly tilted chest-up shot, determined expression."
+    }
+  }
+}
